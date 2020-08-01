@@ -28,8 +28,7 @@ Sử dụng khi version mà ta sử dụng để push lên remote nhỏ hơn ver
 26. (git merge nameBranch --no-ff ) sẽ merge branch một cách rõ ràng bằng cách tạo commit ra ngoài và đi vào lại để dễ dàng theo dõi và kiểm soát\
 no ff là no fast forward
 
-
-
+27. (git reset commitID) sẽ xóa toàn bộ lịch sử sau commitID
 
 
 
