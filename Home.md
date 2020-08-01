@@ -30,6 +30,12 @@ ví dụ : var star = {};  star['a'] = new Object();  star['b'] = new Object(); 
 Cách dùng phổ biến của toán tử void là để gửi form hoặc để mở cửa số mới. Ví dụ:  void (window.open());
 hoặc <a href="javascript:void(window.open())">noi dung</a>
 
+11. Có một đối tượng trong javascript mà khi dùng function ta ngầm định cho list param đó là 👍  arguments
+ví dụ: function myfunc(){
+   var firstArg = arguments[0];
+   alert(firstArg );
+}
+
 
 
 
