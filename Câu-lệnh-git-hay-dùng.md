@@ -25,6 +25,9 @@ Sử dụng khi version mà ta sử dụng để push lên remote nhỏ hơn ver
 24. (git merge nameBranch) merge nhánh nameBranch vào nhánh hiện tại (lưu lại lịch sử theo thời gian)
 25. (git rebase name) rebase nhánh name vào branch hiện tại (cũng là phương pháp merge nhưng phương pháp này sẽ rebase nhánh name về với history cơ sở chung và sau đó merge với phần sau của nhánh hiện tại
 
+26. (git merge nameBranch --no-ff ) sẽ merge branch một cách rõ ràng bằng cách tạo commit ra ngoài và đi vào lại để dễ dàng theo dõi và kiểm soát\
+no ff là no fast forward
+
 
 
 
