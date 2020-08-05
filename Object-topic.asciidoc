@@ -1,0 +1,21 @@
+1. Array sử dụng forEach:
+## cú pháp: array.forEach(callback(element, index, arr), thisValue)
+arr.forEach((num, index) => {
+    return arr[index] = num * 2;
+});
+// Result: arr = [2, 4, 6, 8, 10]
+hoặc dùng như sau
+function func() { 
+      
+        // Original array 
+        const items = [12, 24, 36]; 
+        const copy = []; 
+  
+        items.forEach(function (item) { 
+            copy.push(item + item+2); 
+        }); 
+  
+        document.write(copy); 
+    } 
+    func(); 
+2. 
