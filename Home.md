@@ -16,6 +16,7 @@ ví dụ : var myDate = new Date();
         }
 6. Chuyển sang kiểu số với ký tự + :  
 ví dụ : var x = +"43";
+
 7. Tạo số âm với dấu - : ví dụ var y = "754";            var negativ = -y;
 8. Sử dụng toán tử delete : xóa một thuộc tính của đối tượng hoặc một chỉ mục của array, hoặc chuyển giá trị thành undefined
 ví dụ : với array : var arr = ["a", "b", "c"];                  delete arr[0];  => kq: a[undefined, "b", "c"];
@@ -36,6 +37,12 @@ ví dụ: function myfunc(){
    alert(firstArg );
 }
 
-
+12. Tạo thuộc tính js: ví dụ tạo thuộc tính pro1 cho đối tượng a : với thộc tính pro1 là kiểu đối tượng của Card
+var a = {};
+function Card(x, y){
+this.x = x;
+this.y = y;
+}
+a[pro1] = new Card(3, 4);
 
 
