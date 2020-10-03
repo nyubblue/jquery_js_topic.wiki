@@ -30,6 +30,17 @@ no ff là no fast forward
 
 27. (git reset commitID) sẽ xóa toàn bộ lịch sử sau commitID
 
+28. git remote add origin https://github.com/nyubblue/jquery_js_topic.git
+ở đây origin là tên đặt tùy ý nhưng thường người ta dùng tên chung này
+
+29. git remote 
+hiển thị remote kết nối
+
+30. git remote -v hiển thị các remote kết nối
+
+31. git push -u origin master
+để push lên nhánh master và -u là upstream để lần sau chỉ cần gõ git push là nó sẽ tự động làm
+
 
 
 
