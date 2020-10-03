@@ -35,3 +35,17 @@ sets its background color as black.
 🥇“$("body div p”).css("background-color", "gray")” accesses all “p” taps inside
 the “div” tag which locates inside the “body” tag, and sets the background color
 as gray.
+
+👍 Để đếm số lượng của selector ta dùng như sau:
+🔢 “$("li").size());” accesses the tag “li”, and counts how many tags “li”. 🔢 
+
+👍 The show( ) method is used to show the hidden elements which are selected.
+🔢 $("#divMsg").show() accesses the tag whose id is “divMsg”, and shows its
+hidden contents. 🔢 
+
+👍 The hide( ) method is used to hidden the showed elements which are selected.
+🔢 $("#divMsg").hide() accesses the tag whose id is “divMsg”, and hiddent its
+showed contents. 🔢 
+
+
+
