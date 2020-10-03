@@ -12,4 +12,18 @@ bien.css("background-color: yellow"); để lấy thao tác với css
 
 “$ (“'p:nth-child(4)”). css( )” accesses the fourth tag, and sets a css style.
 
+🥇 Set CSS by Index : $(“div”).eq(n).css( ) accesses an element whose index number is “n”, and sets a
+css style.
+The .eq() selector is used to select an element with a specific index number.
+Note: The index numbers starts from 0, so the first element will have the index
+number 0.
 
+🥇 “$("div:first").css("background-color", "black")” accesses the first tag “div”, and
+sets its background color as black
+
+🥇“$("div:last").css("background-color", "black")” accesses the last tag “div”, and
+sets its background color as black.
+
+🥇“$("body div p”).css("background-color", "gray")” accesses all “p” taps inside
+the “div” tag which locates inside the “body” tag, and sets the background color
+as gray.
