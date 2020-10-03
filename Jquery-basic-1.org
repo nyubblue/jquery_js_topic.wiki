@@ -15,8 +15,16 @@ bien.css("background-color: yellow"); để lấy thao tác với css
 🥇 Set CSS by Index : $(“div”).eq(n).css( ) accesses an element whose index number is “n”, and sets a
 css style.
 The .eq() selector is used to select an element with a specific index number.
-Note: The index numbers starts from 0, so the first element will have the index
-number 0.
+Note: The index numbers starts from 0, so the first element will have the index number 0.
+
+👍 $('selector').addClass('red'); để thêm class
+
+👍 The toggleClass( ) method is used to add or remove class for every element in
+the matching selected elements. If the specified class is missing, the class will be added and if class is added, the
+class will be removed.(vnese: tức là khi click nó sẽ add class và khi click lần 2 nó sẽ xóa class xen kẽ nhau )
+🔢 $('#add_toggle_class').toggleClass("redClass"); 🔢 
+
+
 
 🥇 “$("div:first").css("background-color", "black")” accesses the first tag “div”, and
 sets its background color as black
