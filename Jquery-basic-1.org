@@ -47,5 +47,16 @@ hidden contents. 🔢
 🔢 $("#divMsg").hide() accesses the tag whose id is “divMsg”, and hiddent its
 showed contents. 🔢 
 
+👍 “toggle( )” switches between hide( ) and show( ) for the matching elements.
+
+👍 The slideUp() method is used to slide the matched element up and hide it. Tức là khi kích khởi sự kiện thì nó sẽ thực hiện kéo thành phần được chọn từ dưới lên và hidden nó.
+
+👍 tương tự slideUp() thì slideDown() sẽ bị kéo theo chiều ngược lại , tức là từ trên xuống
+
+👍 sử dụng replaceWith("text") để thay đổi toàn bộ nội dụng của selector đc chọn
+
+👍 sử dụng after("đoạn inner html ") hoặc before("đoạn inner html ") để thêm vào sau/ trước selector đoạn html
+
+
 
 
