@@ -14,9 +14,53 @@ return this.name;
 ---> context is in the function
 
 :+1: in the case context is subfunction
-function (){
+function hello(){
 name: 'buyn',
 hello : function() {
 return 'Hi ' + this.name;
+}}
+
+hello(); ----> kq: Hi undefined do context of subfunction don't have 'name'
+
+:+1: resolve 1
+var a = function hello(){
+name: 'buyn',
+hello : function() {
+return 'Hi ' + this.name;
+}.bind(a);
+}
+
+:+1: resolve 2
+var a = function hello(){
+var that = this;
+name: 'buyn',
+hello : function() {
+return 'Hi ' + that.name;
 }
 }
+
+:+1: resolve 3 -> dung arrow function (do arraw function ko co context)
+function hello(){
+name: 'buyn',
+hello : () => {
+return 'Hi ' + this.name;
+}}
+
+3. template string:  
+su dung kieu truyen paramam ${}
+vi du : `Hello ${name} `;
+
+4. arguments variable is default in the function of javascript
+function() {
+let res;
+for( let i = 0; i< arguments.length ;i ++) {  
+res += arguments[i];   
+}     
+  return res;
+}
+
+5. tham so defefault  
+function hello(name = 'buyn') {   
+return `Hi ${name} `;  
+}   
+  
