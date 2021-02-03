@@ -37,5 +37,7 @@ it will create a new commit and clone the changes of @hashCommit
 ```xml
 create a file is named .gitignorge to don't tracking file or directory
 ```
+delete a folder in remote : git rm -r --cached foldername 
 
+delete a file in remote : git rm --cached filename 
 
