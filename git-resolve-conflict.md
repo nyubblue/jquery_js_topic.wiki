@@ -7,12 +7,14 @@ git rebase master
 then, resolve file is conflicted
 
 git add filename
-*. step
+
+Hoac
+
 git commit -m "commit"
 
 git push 
 
-*. or step
+Hoac
 
 
 git rebase --continue
