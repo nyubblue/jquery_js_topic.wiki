@@ -27,8 +27,7 @@ var cat = new Cat('fluffy', 'white');
 console.log(Cat.prototype === cat.__proto__);    //true
 
 var c = {n: 2};
-Cat._proto_ = c;
-
+cat._proto_ = c;
 
 
 
