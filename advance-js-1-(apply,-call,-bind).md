@@ -35,3 +35,11 @@ average(1,2,3); //output: 2
 🔢 Note: "arguments" is parameters of sum() that is default in javascript.
 
 
+3. bind()
+var func = function.bind(this, arg1, arg2...);
+- bind() return a new function
+- You can use call()/apply() to invoke the function immediately
+- bind() returns a bound function that, when executed later, will have the correct context (“this”) for calling the original function. So bind() can be used when the function needs to be called later in certain events when it’s useful.
+
+
+
