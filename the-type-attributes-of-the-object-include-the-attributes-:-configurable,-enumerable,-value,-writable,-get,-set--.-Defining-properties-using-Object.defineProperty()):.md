@@ -1,5 +1,5 @@
-- configurable: Chỉ định xem thuộc tính có thể bị xóa hoặc thay đổi hay không.
-- enumerable: Chỉ định xem thuộc tính có thể được trả về trong vòng lặp hay không.
+- configurable: Xác định xem một thuộc tính có thể được định nghĩa lại hoặc loại bỏ thông qua toán tử delete hay không.
+- enumerable: Chỉ ra rằng một thuộc tính sẽ được trả về trong vòng lặp for in
 - writable: Chỉ định xem thuộc tính có thể thay đổi hay không.
 
 🔢 Sample:
