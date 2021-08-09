@@ -1,0 +1,105 @@
+🥇 A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In other words, a closure gives you access to an outer function’s scope from an inner function. In JavaScript, closures are created every time a function is created, at function creation time.
+
+-----------------------------------------------------------
+✌️ Type 1: The closures can access to the outer function, even outer function is returned.
+Sample:
+
+function makeFunc() {
+  var name = 'Mozilla';
+  function displayName() {
+    alert(name);
+  }
+  return displayName;
+}
+
+var myFunc = makeFunc();
+myFunc();
+
+-----------------------------------------------
+another exx
+function makeAdder(x) {
+  return function(y) {
+    return x + y;
+  };
+}
+
+var add5 = makeAdder(5);
+var add10 = makeAdder(10);
+
+console.log(add5(2));  // 7
+console.log(add10(2)); // 12
+
+-----------------------------------------------------
+
+✌️ Type 2: Closures lưu tham chiếu đến biến của hàm bên ngoài
+Closure không lưu giá trị. Closures trở nên thú vị khi giá trị của biến của hàm bên ngoài thay đổi trươc khi closures được gọi. Đây là một "tính năng" mạnh mẽ có thể được khai thác theo nhiều cách sáng tạo, ví dụ:
+
+function celebrityID () {
+    var celebrityID = 999;
+    // Ta đang trả về một object với các hàm bên trong.
+    // Tất cả các hàm bên trong có thể truy cập đến biến của hàm ngoài (celebrityID).
+    return {
+        getID: function ()  {
+            // Hàm này sẽ trả về celebrityID đã được cập nhật.
+            // Nó sẽ trả về giá trị hiện tại của celebrityID, sau khi setID thay đổi nó.
+          return celebrityID;
+        },
+        setID: function (theNewID)  {
+            // Hàm này sẽ thay đổi biến của hàm ngoài khi gọi.
+            celebrityID = theNewID;
+        }
+    }
+
+}
+
+var mjID = celebrityID (); //Lúc này, celebrityID đã trả về
+mjID.getID(); // 999
+mjID.setID(567); // Thay đổi biến của hàm ngoài
+mjID.getID(); // 567: Tả về biến celebrityID đã được cập nhật.
+
+
+-------------------------------------------------------------------------
+
+🔢 Note : Because the closures can access to variables that is updated at outer function So It can make bugs ❌ 
+
+function eventCreator(events) {
+	var i;
+	var uniqueID = 100;
+	for(i=0 ; i< events.length; i++) {
+		events[i].id = function() {
+			return i+uniqueID;
+		}
+	}
+
+	return events;
+}
+
+var elmEvents = [{name: "Selena", id: 0}, {name: "Syndra", id: 0}, {name: "Thomas", id: 0}];
+
+var targetEvents = eventCreator(elmEvents);
+
+var oneEvent = targetEvents[0];
+console.log(oneEvent.id()); // bug because it shows 103 at all elements of object array.
+
+🌵 Resolve : using Immediately Invoked Function Expression (IIFE)
+
+function eventCreator(events) {
+	var i;
+	var uniqueID = 100;
+	for(i=0 ; i< events.length; i++) {
+		events[i].id = function(i) {
+			return function() {
+				return i+uniqueID;
+		}()
+		}(i); // run immediately function with param i 
+	}
+
+	return events;
+}
+
+var elmEvents = [{name: "Selena", id: 0}, {name: "Syndra", id: 0}, {name: "Thomas", id: 0}];
+
+var targetEvents = eventCreator(elmEvents);
+
+var oneEvent = targetEvents[0];
+console.log(oneEvent.id);
