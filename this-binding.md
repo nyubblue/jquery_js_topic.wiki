@@ -37,7 +37,9 @@ obj.refer();
 Sample:
 var obj = { name: "new object", refer: this.name+" (created)" };
 obj.refer;
-//kq: new object (created)
+//kq: (created)
+obj.name;
+//kq: new object
 
 🔢 Note: this is refer for object of case function that have the property is declared 
 Sample: var fnc = function() { console.log("hello"); };
